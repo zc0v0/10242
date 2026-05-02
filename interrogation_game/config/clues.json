@@ -1,0 +1,164 @@
+{
+  "clues": [
+    {
+      "id": "clue_001",
+      "title": "现场指纹",
+      "description": "在案发现场客厅茶几上发现了张明的指纹。这张茶几上有一个被打翻的杯子，杯沿有血迹。",
+      "clue_type": "physical",
+      "reliability_score": 0.95,
+      "discovered_by": "法医鉴证科",
+      "location": "李明家客厅",
+      "related_suspects": ["suspect_001"],
+      "is_confirmed": true,
+      "supports_guilt": true,
+      "supports_innocence": false,
+      "contradiction_points": [
+        "如果张明说案发当晚不在场，与这枚指纹矛盾"
+      ]
+    },
+    {
+      "id": "clue_002",
+      "title": "公司账户异常",
+      "description": "在过去三个月里，有五笔共计500万的款项从公司账户被转出到一个匿名账户。转账审批由张明负责。",
+      "clue_type": "documentary",
+      "reliability_score": 0.9,
+      "discovered_by": "法务审计",
+      "location": "公司财务系统",
+      "related_suspects": ["suspect_001"],
+      "is_confirmed": true,
+      "supports_guilt": true,
+      "supports_innocence": false,
+      "contradiction_points": [
+        "如果张明声称没有财务问题，与这个线索矛盾"
+      ]
+    },
+    {
+      "id": "clue_003",
+      "title": "监控录像故障",
+      "description": "公司监控录像显示张明在案发当晚8:15离开公司，但在9:00-10:00之间的录像出现了长达一小时的空白。",
+      "clue_type": "digital",
+      "reliability_score": 0.7,
+      "discovered_by": "安全部门",
+      "location": "公司安保室",
+      "related_suspects": ["suspect_001"],
+      "is_confirmed": true,
+      "supports_guilt": true,
+      "supports_innocence": false,
+      "contradiction_points": [
+        "如果张明声称整晚都在公司，与监控空白期矛盾"
+      ]
+    },
+    {
+      "id": "clue_004",
+      "title": "王婷的社交媒体",
+      "description": "在案发前三天，王婷在朋友圈发布了一条动态：\"有些人迟早会遭到报应\"，配图是李明在会议上批评她的照片。",
+      "clue_type": "digital",
+      "reliability_score": 0.8,
+      "discovered_by": "网安部门",
+      "location": "微信朋友圈",
+      "related_suspects": ["suspect_002"],
+      "is_confirmed": true,
+      "supports_guilt": true,
+      "supports_innocence": false,
+      "contradiction_points": [
+        "如果王婷声称对李明没有怨恨，与这条动态矛盾"
+      ]
+    },
+    {
+      "id": "clue_005",
+      "title": "邻居证词",
+      "description": "李明家对门邻居作证，在案发当晚9:30左右，看到一个穿着深色西装的男子匆忙从李明家离开。这个男子看起来很慌张，不时回头张望。",
+      "clue_type": "testimonial",
+      "reliability_score": 0.65,
+      "discovered_by": "办案民警",
+      "location": "李明家小区",
+      "related_suspects": [],
+      "is_confirmed": false,
+      "supports_guilt": true,
+      "supports_innocence": false,
+      "contradiction_points": [
+        "如果嫌疑人声称当晚没有去过李明家，与这份证词矛盾"
+      ]
+    },
+    {
+      "id": "clue_006",
+      "title": "李伟的行程",
+      "description": "酒店入住记录显示李伟在案发当晚8:00入住了邻市一家五星级酒店，次日上午10:00退房。但调查发现从该市到案发地点走高速只需1小时40分钟。",
+      "clue_type": "documentary",
+      "reliability_score": 0.75,
+      "discovered_by": "办案民警",
+      "location": "邻市XX大酒店",
+      "related_suspects": ["suspect_003"],
+      "is_confirmed": true,
+      "supports_guilt": false,
+      "supports_innocence": true,
+      "contradiction_points": [
+        "虽然有不在场证明，但往返时间充足"
+      ]
+    },
+    {
+      "id": "clue_007",
+      "title": "财务报告异常",
+      "description": "在李明去世前一周，他曾要求审计部门对公司过去两年的财务进行全面审查。这一要求让张明非常不安。",
+      "clue_type": "documentary",
+      "reliability_score": 0.85,
+      "discovered_by": "法务审计",
+      "location": "公司内部邮件",
+      "related_suspects": ["suspect_001"],
+      "is_confirmed": true,
+      "supports_guilt": true,
+      "supports_innocence": false,
+      "contradiction_points": [
+        "如果张明声称与李明关系良好，与这个线索矛盾"
+      ]
+    },
+    {
+      "id": "clue_008",
+      "title": "死者最后通话",
+      "description": "李明的手机通话记录显示，他在案发当晚9:15与张明通了一个长达8分钟的电话。这通电话之后，李明没有再拨打或接听任何电话。",
+      "clue_type": "digital",
+      "reliability_score": 0.95,
+      "discovered_by": "电信运营商",
+      "location": "手机通话记录",
+      "related_suspects": ["suspect_001"],
+      "is_confirmed": true,
+      "supports_guilt": true,
+      "supports_innocence": false,
+      "contradiction_points": [
+        "如果张明声称当晚没有与李明联系，与通话记录矛盾"
+      ]
+    },
+    {
+      "id": "clue_009",
+      "title": "王婷的请假记录",
+      "description": "公司考勤系统显示王婷在案发当天下午3:00请假离开公司，请假理由是\"身体不适\"。但她的微信步数显示当天晚上有2000多步的活动量。",
+      "clue_type": "digital",
+      "reliability_score": 0.6,
+      "discovered_by": "办案民警",
+      "location": "公司考勤系统/微信运动",
+      "related_suspects": ["suspect_002"],
+      "is_confirmed": true,
+      "supports_guilt": true,
+      "supports_innocence": false,
+      "contradiction_points": [
+        "如果王婷声称在家休息，与微信步数矛盾"
+      ]
+    },
+    {
+      "id": "clue_010",
+      "title": "合伙协议",
+      "description": "律师事务所提供的合伙协议显示，如果李明因任何原因无法履行职责，李伟将自动获得公司75%的控制权。",
+      "clue_type": "documentary",
+      "reliability_score": 0.9,
+      "discovered_by": "律师事务所",
+      "location": "XX律师事务所",
+      "related_suspects": ["suspect_003"],
+      "is_confirmed": true,
+      "supports_guilt": true,
+      "supports_innocence": false,
+      "contradiction_points": [
+        "如果李伟声称没有利益动机，与这份协议矛盾"
+      ]
+    }
+  ]
+}

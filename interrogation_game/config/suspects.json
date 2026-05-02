@@ -1,0 +1,125 @@
+{
+  "suspects": [
+    {
+      "id": "suspect_001",
+      "is_guilty": true,
+      "profile": {
+        "name": "张明",
+        "age": 32,
+        "occupation": "公司财务总监",
+        "background": "张明在公司工作8年，一直是老板李明的得力助手。最近被发现有赌博恶习，欠了一大笔债。",
+        "relationship_to_victim": "下属/亲信",
+        "motive": "财务问题 + 被老板发现挪用公款",
+        "personality_traits": ["聪明", "谨慎", "易怒", "有城府"],
+        "emotional_sensitivity": {
+          "pressure": 1.3,
+          "induction": 0.8,
+          "empathy": 0.6
+        },
+        "breaking_point_threshold": 65.0,
+        "lying_tendency": 0.7,
+        "alibi": "案发当晚我一直在公司加班，直到10点多才离开。公司监控应该有记录。",
+        "alibi_weaknesses": [
+          "公司监控在案发时段正好出现故障",
+          "最后离开公司的时间无法确定",
+          "从公司到案发现场只需20分钟车程"
+        ],
+        "secret_details": [
+          "挪用了公司500万公款用于赌博",
+          "案发当晚确实去过李明家",
+          "与李明发生了激烈争吵",
+          "李明威胁要报警",
+          "因一时冲动推搡了李明",
+          "李明头部撞到桌角后倒地",
+          "慌乱中逃离了现场",
+          "伪造了不在场证明"
+        ],
+        "truthful_responses": {
+          "关于财务问题": "是的，我最近手头有些紧...",
+          "关于李明的威胁": "他...他说要让我身败名裂..."
+        },
+        "false_responses": {
+          "关于不在场证明": "我整晚都在公司，有同事可以作证。",
+          "关于现场指纹": "那是我之前去他家拜访留下的。"
+        }
+      }
+    },
+    {
+      "id": "suspect_002",
+      "is_guilty": false,
+      "profile": {
+        "name": "王婷",
+        "age": 28,
+        "occupation": "李明的秘书",
+        "background": "王婷担任李明秘书3年。近期因工作失误被李明当众训斥，还被降了薪。",
+        "relationship_to_victim": "秘书",
+        "motive": "被降薪和当众羞辱的怨恨",
+        "personality_traits": ["敏感", "情绪化", "记仇", "但胆小"],
+        "emotional_sensitivity": {
+          "pressure": 0.9,
+          "induction": 1.2,
+          "empathy": 1.4
+        },
+        "breaking_point_threshold": 50.0,
+        "lying_tendency": 0.4,
+        "alibi": "案发那天我不舒服，下午就请假回家了。之后一直在家休息，没有出门。",
+        "alibi_weaknesses": [
+          "独自在家，没有目击者",
+          "曾在社交媒体上表达过对李明的不满"
+        ],
+        "secret_details": [
+          "确实非常怨恨李明",
+          "曾在日记中写下希望李明倒霉的话",
+          "案发当天确实在家，但心里有罪恶感",
+          "怀疑是张明干的，但不敢说"
+        ],
+        "truthful_responses": {
+          "关于怨恨": "是的，我确实对他有意见...",
+          "关于怀疑": "我...我觉得张明那天有点不对劲..."
+        },
+        "false_responses": {
+          "关于日记": "那只是我一时气话，不是认真的。"
+        }
+      }
+    },
+    {
+      "id": "suspect_003",
+      "is_guilty": false,
+      "profile": {
+        "name": "李伟",
+        "age": 45,
+        "occupation": "公司合伙人",
+        "background": "李伟与李明共同创办公司，但近年来两人在公司发展方向上分歧越来越大。",
+        "relationship_to_victim": "合伙人/朋友",
+        "motive": "公司控制权之争 + 理念不合",
+        "personality_traits": ["老练", "沉稳", "城府深", "善于隐藏情绪"],
+        "emotional_sensitivity": {
+          "pressure": 0.5,
+          "induction": 1.1,
+          "empathy": 0.7
+        },
+        "breaking_point_threshold": 80.0,
+        "lying_tendency": 0.5,
+        "alibi": "案发当晚我在外地出差，有酒店入住记录和机票为证。",
+        "alibi_weaknesses": [
+          "可以在短时间内往返",
+          "与李明近期矛盾激化"
+        ],
+        "secret_details": [
+          "确实想让李明退出公司",
+          "曾找人调查李明的财务问题",
+          "案发当天确实在外地",
+          "得知李明死讯时感到复杂",
+          "怀疑是张明或王婷所为"
+        ],
+        "truthful_responses": {
+          "关于矛盾": "是的，我们最近在公司发展上有分歧。",
+          "关于调查": "我确实关注过公司财务，但那是我的职责。"
+        },
+        "false_responses": {
+          "关于退出公司": "我从未想过让李明离开。"
+        }
+      }
+    }
+  ]
+}
