@@ -775,8 +775,7 @@
               "possible_responses": [
                 {
                   "id": "resp_lw_6_1",
-                  "text": "（表情凝重）张明...他最近很慌张。他在转移公司资产。李明可能发现了，所以才..."
-                  ，
+                  "text": "（表情凝重）张明...他最近很慌张。他在转移公司资产。李明可能发现了，所以才...",
                   "response_type": "cooperation",
                   "required_cooperation_range": {"min": 10},
                   "reveals_information": ["知道张明在转移资产", "怀疑是张明干的"],
