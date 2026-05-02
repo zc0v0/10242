@@ -149,6 +149,7 @@ class JsonLoader:
                 )
             node_ids.add(node_id)
 
+        for i, node in enumerate(nodes):
             if "options" in node:
                 for j, option in enumerate(node["options"]):
                     next_node = option.get("next_node_id")
